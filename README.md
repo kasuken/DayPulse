@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/DayPulse.App/wwwroot/icon.svg" alt="DayPulse logo" width="96" height="96">
+<img src="docs/images/readme-banner.svg" alt="DayPulse — your day, in perspective. Seven journal pages evoke a week of daily reflection." width="1120">
 
 # DayPulse
 

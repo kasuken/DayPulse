@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="400" viewBox="0 0 1120 400" role="img" aria-labelledby="title description">
+  <title id="title">DayPulse</title>
+  <desc id="description">Your day, in perspective. Seven fanned journal pages in mint and teal represent the quiet rhythm of daily reflection, not recorded wellbeing data.</desc>
+  <rect width="1120" height="400" rx="24" fill="#121D23"/>
+  <rect x="1" y="1" width="1118" height="398" rx="23" fill="none" stroke="#354B56" stroke-width="2"/>
+  <g transform="translate(64 60)">
+    <rect width="64" height="64" rx="19" fill="#256F64"/>
+    <path d="M12 36h13l8-20 10 34 8-14h5" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="60" y="241" fill="#EDF4F6" font-family="Manrope, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-5">DayPulse</text>
+  <text x="64" y="300" fill="#B3C5CE" font-family="Manrope, Arial, sans-serif" font-size="40" letter-spacing="-.8">Your day, in perspective.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(712 202) rotate(-24)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#1A2931" stroke="#354B56" stroke-width="2"/>
+      <circle cy="-77" r="5" fill="#85D6BD"/>
+      <path d="M-12-31Q13-50 12-17T-12 24T12 67" stroke="#85D6BD" stroke-width="3"/>
+    </g>
+    <g transform="translate(759 191) rotate(-16)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#21353E" stroke="#52636B" stroke-width="2"/>
+      <circle cy="-77" r="5" fill="#85D6BD"/>
+      <path d="M-12-34Q12-12 0 9T12 58" stroke="#85D6BD" stroke-width="3"/>
+    </g>
+    <g transform="translate(807 185) rotate(-8)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#256F64" stroke="#85D6BD" stroke-width="2"/>
+      <circle cy="-77" r="5" fill="#EDF4F6"/>
+      <path d="M-12-34Q12-48 12-20T-12 26T12 61" stroke="#EDF4F6" stroke-width="3"/>
+    </g>
+    <g transform="translate(855 183)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#85D6BD"/>
+      <circle cy="-77" r="7" fill="#112D27"/>
+      <path d="M-12-34Q17-21 0 5T-12 40T12 67" stroke="#112D27" stroke-width="4"/>
+    </g>
+    <g transform="translate(903 185) rotate(8)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#256F64" stroke="#85D6BD" stroke-width="2"/>
+      <circle cy="-77" r="5" fill="#EDF4F6"/>
+      <path d="M-12-34Q12-15 0 12T12 64" stroke="#EDF4F6" stroke-width="3"/>
+    </g>
+    <g transform="translate(951 191) rotate(16)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#21353E" stroke="#52636B" stroke-width="2"/>
+      <circle cy="-77" r="5" fill="#85D6BD"/>
+      <path d="M12-34Q-17-13 0 14T-12 61" stroke="#85D6BD" stroke-width="3"/>
+    </g>
+    <g transform="translate(998 202) rotate(24)">
+      <rect x="-32" y="-114" width="64" height="228" rx="24" fill="#1A2931" stroke="#354B56" stroke-width="2"/>
+      <circle cy="-77" r="5" fill="#85D6BD"/>
+      <path d="M-12-34Q12-51 12-21T-12 22T12 66" stroke="#85D6BD" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
